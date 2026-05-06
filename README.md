@@ -68,9 +68,3 @@ Run the sample recipe:
 ```powershell
 python .\src\data_chatbot_recipes.py
 ```
-
-## Security
-
-The original notebook files are intentionally ignored because they contained old local outputs and hardcoded experimental API-key cells. Do not commit raw notebooks unless they have been cleaned and re-scanned.
-
-This repository keeps only sanitized code, documentation, and a tiny sample dataset.
