@@ -1,0 +1,42 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Raw exploratory notebooks with old local outputs/secrets
+*.ipynb
+.ipynb_checkpoints/
+
+# Raw datasets and generated indexes
+*.csv
+*.xlsx
+*.json
+*.mp3
+*.pkl
+data.txt
+!sample_data/*.csv
+
+# Python cache/build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Environments and dependencies
+.venv/
+venv/
+env/
+node_modules/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

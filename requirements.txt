@@ -1,0 +1,11 @@
+faiss-cpu
+langchain
+langchain-community
+langchain-experimental
+langchain-openai
+openai
+openpyxl
+pandas
+python-dotenv
+sqlalchemy
+unstructured
