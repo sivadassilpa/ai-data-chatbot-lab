@@ -1,9 +1,9 @@
-# Secrets and local configuration
+# Local configuration
 .env
 .env.*
 !.env.example
 
-# Raw exploratory notebooks with old local outputs/secrets
+# Raw exploratory notebooks
 *.ipynb
 .ipynb_checkpoints/
 

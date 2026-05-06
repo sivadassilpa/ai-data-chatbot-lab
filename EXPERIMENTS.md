@@ -135,21 +135,21 @@ The right tool depends on the structure of the source data.
 
 ## Current System
 
-- Sanitized Python helper recipes
+- Python helper recipes
 - Small hydrogen project sample dataset
 - Notes describing each notebook experiment
-- GitHub-safe ignore rules for raw notebooks and local data
+- Small reusable structure around the original notebook experiments
 
 ## Limitations
 
-- The original notebooks are not included in the portfolio commit because they contain old hardcoded API-key cells
+- The original notebooks remain local working notes
 - The sample dataset is intentionally small
 - The code is a lab recipe collection, not a finished app
 - Some original LangChain APIs may need modernization before production use
 
 ## Production Next Steps
 
-- Rebuild the best experiments as clean notebooks without outputs or keys
+- Rebuild the best experiments as clean notebooks
 - Add a simple Streamlit or FastAPI interface
 - Add a data ingestion layer for CSV, Excel, JSON, URL, and audio
 - Add tests for schema detection and SQL query generation

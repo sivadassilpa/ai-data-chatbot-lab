@@ -2,7 +2,7 @@
 
 A collection of experiments for building chat interfaces over different data sources: web pages, SQL tables, Excel files, CSV files, JSON records, URLs, vector stores, and audio transcripts.
 
-The original work was a notebook lab. This portfolio version keeps the useful ideas while excluding raw notebooks, local outputs, and old API keys from Git.
+The original work was a notebook lab. This version organizes the reusable patterns into small helper recipes and experiment notes.
 
 ## What It Demonstrates
 
@@ -11,7 +11,7 @@ The original work was a notebook lab. This portfolio version keeps the useful id
 - JSON data exploration with LangChain tools
 - URL ingestion and FAISS vector indexing
 - Audio transcription with OpenAI speech-to-text
-- Safe project hygiene for old notebook experiments
+- Reusable recipes based on notebook experiments
 
 ## Experiment Map
 
@@ -30,7 +30,7 @@ See [EXPERIMENTS.md](EXPERIMENTS.md) for the lab notes.
 
 ```text
 src/
-  data_chatbot_recipes.py       Sanitized helper recipes from the notebooks
+  data_chatbot_recipes.py       Helper recipes from the notebooks
 sample_data/
   hydrogen_projects_sample.csv  Small safe sample dataset
 ```
